@@ -63,7 +63,9 @@ public class WebConfig implements WebMvcConfigurer {
                         "/api/review",
                         "/api/review/order/**",
                         // 站内消息（取餐提醒红点）
-                        "/api/notice/**")
+                        "/api/notice/**",
+                        // 秒杀抢购需登录
+                        "/api/seckill/**")
                 .order(3);
     }
 

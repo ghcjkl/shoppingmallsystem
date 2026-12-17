@@ -1,0 +1,22 @@
+package com.shoping.module.seckill.config;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.core.io.ClassPathResource;
+import org.springframework.data.redis.core.script.DefaultRedisScript;
+import org.springframework.scripting.support.ResourceScriptSource;
+
+/**
+ * 秒杀 Lua 脚本配置：启动时加载一次，避免每次抢购都读文件。
+ */
+@Configuration
+public class SeckillRedisConfig {
+
+    @Bean
+    public DefaultRedisScript<Long> seckillDeductScript() {
+        DefaultRedisScript<Long> script = new DefaultRedisScript<>();
+        script.setScriptSource(new ResourceScriptSource(new ClassPathResource("lua/seckill_deduct.lua")));
+        script.setResultType(Long.class);
+        return script;
+    }
+}

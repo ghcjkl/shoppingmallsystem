@@ -58,6 +58,13 @@ public enum ErrorCode {
     AFTER_SALE_REFUND_INVALID(13002, "退款金额不合法"),
     AFTER_SALE_REFUND_EXCEED(13003, "退款金额超过可退上限"),
 
+    SECKILL_NOT_FOUND(16001, "秒杀活动不存在"),
+    SECKILL_NOT_STARTED(16002, "秒杀活动未开始"),
+    SECKILL_ENDED(16003, "秒杀活动已结束"),
+    SECKILL_SOLD_OUT(16004, "已被抢光"),
+    SECKILL_ALREADY_JOINED(16005, "您已参与过该活动"),
+    SECKILL_REQUEST_INVALID(16006, "抢购请求号不能为空"),
+
     REVIEW_NOT_FOUND(15001, "评价不存在"),
     REVIEW_ITEM_NOT_FOUND(15002, "订单明细不存在"),
     REVIEW_NOT_ALLOWED(15003, "只能评价自己已完成订单中的商品"),
