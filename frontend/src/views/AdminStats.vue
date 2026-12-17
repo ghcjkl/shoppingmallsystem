@@ -67,8 +67,8 @@
         <svg class="trend-svg" viewBox="0 0 760 260" preserveAspectRatio="none">
           <defs>
             <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#2f6bff" stop-opacity="0.34" />
-              <stop offset="100%" stop-color="#2f6bff" stop-opacity="0.02" />
+              <stop offset="0%" stop-color="#2c5aa0" stop-opacity="0.34" />
+              <stop offset="100%" stop-color="#2c5aa0" stop-opacity="0.02" />
             </linearGradient>
           </defs>
 
@@ -82,14 +82,14 @@
 
           <!-- 面积 + 折线 -->
           <path :d="areaPath" fill="url(#areaFill)" />
-          <path :d="linePath" fill="none" stroke="#2f6bff" stroke-width="2.4"
+          <path :d="linePath" fill="none" stroke="#2c5aa0" stroke-width="2.4"
                 stroke-linejoin="round" stroke-linecap="round" />
 
           <!-- 数据点 + 悬浮热区 -->
           <g v-for="(p, i) in points" :key="'pt' + i">
             <circle :cx="p.x" :cy="p.y" :r="hoverIndex === i ? 5 : 3"
-                    :fill="hoverIndex === i ? '#1e4fd6' : '#fff'"
-                    stroke="#2f6bff" stroke-width="2" />
+                    :fill="hoverIndex === i ? '#1f4479' : '#fff'"
+                    stroke="#2c5aa0" stroke-width="2" />
             <rect :x="p.x - step / 2" :y="pad.t" :width="step" :height="chartH"
                   fill="transparent" @mouseenter="hoverIndex = i" @mouseleave="hoverIndex = -1" />
           </g>
@@ -130,7 +130,7 @@
 
           <g v-for="(b, i) in hourBars" :key="'hb' + i">
             <rect :x="b.x" :y="b.y" :width="b.w" :height="b.h" rx="4"
-                  :fill="hoverHour === b.hour ? '#1e4fd6' : (b.peak ? '#2f6bff' : '#a9c1ff')"
+                  :fill="hoverHour === b.hour ? '#1f4479' : (b.peak ? '#2c5aa0' : '#b6c7de')"
                   @mouseenter="hoverHour = b.hour" @mouseleave="hoverHour = -1" />
             <text v-if="b.hour % 3 === 0" :x="b.x + b.w / 2" :y="210 - 8"
                   text-anchor="middle" class="axis-text">{{ b.hour }}</text>
@@ -487,7 +487,7 @@ const hourTipLeft = computed(() => {
 })
 
 // ===== 分类结构 =====
-const CAT_COLORS = ['#2f6bff', '#5b8def', '#3f9d63', '#c77c12', '#8b5cf6', '#9aa8c2', '#d5485f']
+const CAT_COLORS = ['#2c5aa0', '#5a7db8', '#3f9d63', '#c77c12', '#8b5cf6', '#9aa8c2', '#d5485f']
 const categoryRows = computed(() => {
   const list = data.value.categoryStats || []
   const total = list.reduce((s, c) => s + Number(c.amount || 0), 0) || 1
@@ -575,7 +575,7 @@ const xTickIndexes = computed(() => {
 })
 
 // ===== 支付方式环形图 =====
-const SEG_COLORS = ['#2f6bff', '#5b7fff', '#8fb0ff', '#3f9d63', '#c77c12', '#9aa8c2']
+const SEG_COLORS = ['#2c5aa0', '#5a7db8', '#b6c7de', '#3f9d63', '#c77c12', '#9aa8c2']
 const radius = 70
 const strokeW = 24
 const CIRC = 2 * Math.PI * radius
@@ -613,7 +613,7 @@ const orderTypeRows = computed(() => {
     orders: t.orders,
     amount: t.amount,
     pct: ((Number(t.amount || 0) / total) * 100).toFixed(1),
-    color: t.orderType === 2 ? '#5b7fff' : '#2f6bff'
+    color: t.orderType === 2 ? '#5a7db8' : '#2c5aa0'
   }))
 })
 
@@ -631,7 +631,7 @@ const topList = computed(() => {
 
 // ===== 状态分布 =====
 const STATUS_COLORS = {
-  1: '#c77c12', 2: '#2f6bff', 3: '#5b7fff', 4: '#3f9d63',
+  1: '#c77c12', 2: '#2c5aa0', 3: '#5a7db8', 4: '#3f9d63',
   5: '#7d8db1', 6: '#b9c3d6', 7: '#d5485f'
 }
 const statusRows = computed(() => {
@@ -711,7 +711,7 @@ onMounted(() => {
   border-radius: 16px;
   background: rgba(255, 255, 255, 0.74);
   border: 1px solid rgba(255, 255, 255, 0.68);
-  box-shadow: 0 6px 18px rgba(47, 107, 255, 0.07);
+  box-shadow: var(--shadow-sm);
 }
 
 .kpi-label {
@@ -839,7 +839,7 @@ onMounted(() => {
 
 .donut-value {
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 600;
   fill: #1a2b4a;
 }
 
@@ -909,7 +909,7 @@ onMounted(() => {
 
 .type-bar {
   height: 10px;
-  border-radius: 999px;
+  border-radius: 8px;
   background: #eef2fb;
   overflow: hidden;
 }
@@ -917,7 +917,7 @@ onMounted(() => {
 .type-bar span {
   display: block;
   height: 100%;
-  border-radius: 999px;
+  border-radius: 8px;
   transition: width 0.3s ease;
 }
 
@@ -948,7 +948,7 @@ onMounted(() => {
   display: grid;
   place-items: center;
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--ink-soft);
   background: #eef2fb;
   flex-shrink: 0;
@@ -956,7 +956,7 @@ onMounted(() => {
 
 .rank.hot {
   color: #fff;
-  background: linear-gradient(135deg, #2f6bff, #5b7fff);
+  background: var(--accent);
 }
 
 .top-main {
@@ -987,7 +987,7 @@ onMounted(() => {
 
 .top-bar {
   height: 8px;
-  border-radius: 999px;
+  border-radius: 8px;
   background: #eef2fb;
   overflow: hidden;
 }
@@ -995,8 +995,8 @@ onMounted(() => {
 .top-bar span {
   display: block;
   height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, #2f6bff, #8fb0ff);
+  border-radius: 8px;
+  background: var(--accent);
 }
 
 /* 状态分布 */
@@ -1023,7 +1023,7 @@ onMounted(() => {
 .st-bar {
   flex: 1;
   height: 9px;
-  border-radius: 999px;
+  border-radius: 8px;
   background: #eef2fb;
   overflow: hidden;
 }
@@ -1031,7 +1031,7 @@ onMounted(() => {
 .st-bar span {
   display: block;
   height: 100%;
-  border-radius: 999px;
+  border-radius: 8px;
 }
 
 .st-num {
@@ -1124,13 +1124,13 @@ onMounted(() => {
 .no-bar {
   display: flex;
   height: 10px;
-  border-radius: 999px;
+  border-radius: 8px;
   overflow: hidden;
   background: #eef2fb;
 }
 
 .no-new {
-  background: linear-gradient(90deg, #2f6bff, #5b7fff);
+  background: var(--accent);
   transition: width 0.3s ease;
 }
 
@@ -1154,7 +1154,7 @@ onMounted(() => {
 }
 
 .dot.new {
-  background: #2f6bff;
+  background: var(--accent);
 }
 
 .dot.old {

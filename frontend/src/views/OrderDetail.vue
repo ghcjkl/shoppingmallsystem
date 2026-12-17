@@ -357,7 +357,7 @@ onMounted(load)
   align-self: flex-start;
   padding: 8px 16px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 8px;
   background: var(--surface);
   color: var(--ink-soft);
   font-size: 13px;
@@ -381,7 +381,7 @@ onMounted(load)
   text-align: center;
   padding: 18px;
   border-radius: 16px;
-  background: linear-gradient(135deg, #eef3ff, #dce7ff);
+  background: #f4f3ee;
 }
 
 .pickup.muted {
@@ -499,7 +499,7 @@ onMounted(load)
 }
 
 .info-row.total {
-  font-weight: 700;
+  font-weight: 600;
   color: var(--ink);
 }
 
@@ -516,7 +516,7 @@ onMounted(load)
 .pay-amount {
   margin-bottom: 14px;
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--accent-deep);
 }
 

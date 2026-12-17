@@ -1,51 +1,51 @@
 :root {
-  --app-bg: #f4f7ff;
+  --app-bg: #faf9f6;
   --surface: #ffffff;
-  --ink: #1a2b4a;
-  --ink-soft: #33456b;
-  --muted: #7d8ba8;
-  --line: #e3e9f6;
-  --accent: #2f6bff;
-  --accent-deep: #1e4fd6;
-  --accent-light: #7aa5ff;
-  --green: #3f9d63;
-  --red: #d5485f;
+  --ink: #202a3c;
+  --ink-soft: #4b5464;
+  --muted: #8a93a3;
+  --line: #e8e6e0;
+  --accent: #2c5aa0;
+  --accent-deep: #1f4479;
+  --accent-soft: #f5f8fd;
+  --green: #3f8a63;
+  --red: #c0473f;
 
-  --shadow-sm: 0 6px 18px rgba(47, 107, 255, 0.06);
-  --shadow: 0 12px 32px rgba(47, 107, 255, 0.10);
+  --shadow-sm: 0 1px 3px rgba(32, 42, 60, 0.05);
+  --shadow: 0 6px 20px rgba(32, 42, 60, 0.08);
 
-  /* 覆盖 Element Plus 主题色为蓝色 */
-  --el-color-primary: #2f6bff;
-  --el-color-primary-light-3: #5f8cff;
-  --el-color-primary-light-5: #8facff;
-  --el-color-primary-light-7: #b8cbff;
-  --el-color-primary-light-8: #cddbff;
-  --el-color-primary-light-9: #eef3ff;
-  --el-color-primary-dark-2: #1e4fd6;
-  --el-color-success: #3f9d63;
-  --el-color-success-light-9: #ecf7f0;
-  --el-color-warning: #e6a23c;
-  --el-color-warning-light-9: #faf3e8;
-  --el-color-danger: #d5485f;
-  --el-color-danger-light-9: #fbecee;
-  --el-color-info: #7d8ba8;
-  --el-color-info-light-9: #f1f4fa;
-  --el-text-color-primary: #1a2b4a;
-  --el-text-color-regular: #33456b;
-  --el-text-color-secondary: #7d8ba8;
-  --el-border-color: #d5dded;
-  --el-border-color-light: #e3e9f6;
-  --el-border-color-lighter: #ebf0fa;
-  --el-border-color-extra-light: #f2f5fc;
-  --el-fill-color: #eef3ff;
-  --el-fill-color-light: #f4f7ff;
-  --el-fill-color-lighter: #f8faff;
+  /* 覆盖 Element Plus 主题色为墨蓝 */
+  --el-color-primary: #2c5aa0;
+  --el-color-primary-light-3: #5a7db8;
+  --el-color-primary-light-5: #8ba4cc;
+  --el-color-primary-light-7: #b6c7de;
+  --el-color-primary-light-8: #cfdaea;
+  --el-color-primary-light-9: #f5f8fd;
+  --el-color-primary-dark-2: #1f4479;
+  --el-color-success: #3f8a63;
+  --el-color-success-light-9: #eef6f1;
+  --el-color-warning: #b8883a;
+  --el-color-warning-light-9: #faf5ea;
+  --el-color-danger: #c0473f;
+  --el-color-danger-light-9: #fbedeb;
+  --el-color-info: #8a93a3;
+  --el-color-info-light-9: #f3f4f6;
+  --el-text-color-primary: #202a3c;
+  --el-text-color-regular: #4b5464;
+  --el-text-color-secondary: #8a93a3;
+  --el-border-color: #dedbd4;
+  --el-border-color-light: #e8e6e0;
+  --el-border-color-lighter: #efede8;
+  --el-border-color-extra-light: #f5f4f0;
+  --el-fill-color: #f5f8fd;
+  --el-fill-color-light: #faf9f6;
+  --el-fill-color-lighter: #fcfbf9;
   --el-fill-color-blank: #ffffff;
   --el-bg-color: #ffffff;
-  --el-bg-color-page: #f4f7ff;
+  --el-bg-color-page: #faf9f6;
   --el-bg-color-overlay: #ffffff;
-  --el-mask-color: rgba(26, 43, 74, 0.32);
-  --el-border-radius-base: 10px;
+  --el-mask-color: rgba(32, 42, 60, 0.38);
+  --el-border-radius-base: 8px;
   --el-font-family: "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei",
     "Helvetica Neue", Arial, sans-serif;
 }
@@ -93,7 +93,7 @@ a {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #c8d4ec;
+  background: #d5d3cd;
   border-radius: 8px;
 }
 
@@ -102,12 +102,12 @@ a {
 }
 
 .el-button {
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .el-card {
-  border: 1px solid rgba(47, 107, 255, 0.08);
-  border-radius: 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
   background: var(--surface);
   box-shadow: var(--shadow-sm);
 }
@@ -119,6 +119,7 @@ a {
 
 .el-card__header b {
   font-size: 15px;
+  font-weight: 600;
 }
 
 .el-card__body {
@@ -126,11 +127,11 @@ a {
 }
 
 .el-tag {
-  border-radius: 999px;
+  border-radius: 6px;
 }
 
 .el-dialog {
-  border-radius: 18px;
+  border-radius: 12px;
 }
 
 /* 手机端全局适配 */

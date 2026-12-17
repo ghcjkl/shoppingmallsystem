@@ -247,7 +247,7 @@ onMounted(load)
 
 .oc-amount {
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--accent-deep);
 }
 
@@ -261,7 +261,7 @@ onMounted(load)
 .pay-amount {
   margin-bottom: 14px;
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--accent-deep);
 }
 

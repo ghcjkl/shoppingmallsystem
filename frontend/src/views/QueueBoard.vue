@@ -297,7 +297,7 @@ onBeforeUnmount(() => {
   font-weight: 800;
   letter-spacing: 1px;
   color: #fff;
-  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+  background: var(--accent);
 }
 
 .pk-main {
@@ -322,7 +322,7 @@ onBeforeUnmount(() => {
 
 .pk-amount {
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--accent-deep);
 }
 
@@ -337,7 +337,7 @@ onBeforeUnmount(() => {
   padding: 16px;
   border-radius: 16px;
   background: var(--surface);
-  border: 1px solid rgba(30, 79, 214, 0.08);
+  border: 1px solid var(--line);
   box-shadow: var(--shadow-sm);
   border-left: 4px solid var(--accent);
 }

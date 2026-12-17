@@ -421,7 +421,7 @@ onMounted(async () => {
   align-self: flex-start;
   padding: 8px 16px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 8px;
   background: var(--surface);
   color: var(--ink-soft);
   font-size: 13px;
@@ -445,11 +445,11 @@ onMounted(async () => {
 }
 
 .cover.type-1 {
-  background: linear-gradient(135deg, #dbe7ff, #aac5ff);
+  background: #f0eee8;
 }
 
 .cover.type-2 {
-  background: linear-gradient(135deg, #dfe8ff, #c4d6ff);
+  background: #eef0eb;
 }
 
 .cover img {
@@ -572,7 +572,7 @@ onMounted(async () => {
 
 .sku-price {
   color: var(--accent-deep);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .ing-price {
@@ -594,7 +594,6 @@ onMounted(async () => {
   background: rgba(255, 253, 249, 0.96);
   border: 1px solid rgba(255, 255, 255, 0.9);
   box-shadow: 0 16px 34px rgba(26, 43, 74, 0.16);
-  backdrop-filter: blur(18px);
 }
 
 .qty {
@@ -709,11 +708,11 @@ onMounted(async () => {
 }
 
 .dist-row:hover {
-  background: rgba(47, 107, 255, 0.06);
+  background: var(--accent-soft);
 }
 
 .dist-row.active {
-  background: rgba(47, 107, 255, 0.1);
+  background: var(--accent-soft);
   color: var(--accent-deep);
 }
 
@@ -725,7 +724,7 @@ onMounted(async () => {
 .dist-bar {
   flex: 1;
   height: 7px;
-  border-radius: 999px;
+  border-radius: 8px;
   background: #eef2fb;
   overflow: hidden;
 }
@@ -733,7 +732,7 @@ onMounted(async () => {
 .dist-bar i {
   display: block;
   height: 100%;
-  border-radius: 999px;
+  border-radius: 8px;
   background: #f0b429;
   transition: width 0.3s ease;
 }
@@ -773,7 +772,7 @@ onMounted(async () => {
   place-items: center;
   font-size: 12px;
   color: #fff;
-  background: linear-gradient(135deg, #2f6bff, #5b8def);
+  background: var(--accent);
   flex-shrink: 0;
 }
 

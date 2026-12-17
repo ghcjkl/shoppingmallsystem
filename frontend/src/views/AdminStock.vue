@@ -457,7 +457,7 @@ onMounted(() => {
   border-radius: 16px;
   background: rgba(255, 255, 255, 0.72);
   border: 1px solid rgba(255, 255, 255, 0.65);
-  box-shadow: 0 6px 18px rgba(47, 107, 255, 0.07);
+  box-shadow: var(--shadow-sm);
 }
 
 .sum-label {
@@ -526,7 +526,7 @@ onMounted(() => {
 
 .stock-num {
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--ink);
 }
 
@@ -548,12 +548,12 @@ onMounted(() => {
 
 .plus {
   color: #3f9d63;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .minus {
   color: #d5485f;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .adj-head {
@@ -568,7 +568,7 @@ onMounted(() => {
 
 .adj-name {
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--ink);
 }
 

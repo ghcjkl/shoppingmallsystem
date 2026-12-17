@@ -579,7 +579,7 @@ onMounted(async () => {
 
 .cat-used {
   color: var(--accent-deep);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .cat-tip {

@@ -6,22 +6,21 @@
         <h2>食光铺子 · 零食奶茶咖啡</h2>
         <p>新鲜现制，下单即做，排队取餐不等待</p>
         <div class="hero-tags">
-          <span>🧋 现制茶饮</span>
-          <span>🍿 休闲零食</span>
-          <span>☕ 精品咖啡</span>
+          <span>现制茶饮</span>
+          <span>休闲零食</span>
+          <span>精品咖啡</span>
         </div>
         <button class="hero-btn" :class="{ disabled: storeClosed }" :disabled="storeClosed" @click="scrollToProducts">
           {{ storeClosed ? '暂停营业中' : '立即点单' }}
         </button>
       </div>
       <div class="hero-art">
-        <div class="hero-emoji">🧋</div>
         <div class="hero-meta" v-if="store">
           <div class="hero-store">{{ store.name || '食光铺子' }}</div>
           <div class="hero-status" :class="{ off: store.status === 0 }">
             {{ store.status === 0 ? '暂停营业' : '营业中' }}
           </div>
-          <div class="hero-addr" v-if="store.address">📍 {{ store.address }}</div>
+          <div class="hero-addr" v-if="store.address">{{ store.address }}</div>
         </div>
       </div>
     </div>
@@ -270,18 +269,6 @@ onMounted(async () => {
   margin: 0 auto;
 }
 
-/* 光斑背景：为毛玻璃提供可透出的色彩 */
-.home::before {
-  content: "";
-  position: absolute;
-  inset: -40px;
-  z-index: 0;
-  pointer-events: none;
-  background:
-    radial-gradient(42% 32% at 12% 6%, rgba(47, 107, 255, 0.20), transparent 60%),
-    radial-gradient(38% 30% at 92% 12%, rgba(122, 165, 255, 0.22), transparent 62%),
-    radial-gradient(46% 36% at 50% 88%, rgba(91, 127, 255, 0.16), transparent 64%);
-}
 
 .home > * {
   position: relative;
@@ -297,19 +284,17 @@ onMounted(async () => {
   gap: 20px;
   padding: 34px 36px;
   margin-bottom: 22px;
-  border-radius: 22px;
+  border-radius: 12px;
   overflow: hidden;
   color: #fff;
-  background: linear-gradient(120deg, rgba(47, 107, 255, 0.72) 0%, rgba(30, 79, 214, 0.78) 55%, rgba(91, 127, 255, 0.66) 100%);
-  backdrop-filter: blur(18px) saturate(160%);
-  -webkit-backdrop-filter: blur(18px) saturate(160%);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  box-shadow: 0 18px 44px rgba(47, 107, 255, 0.30);
+  background: var(--accent);
+  border: 1px solid var(--accent-deep);
+  box-shadow: 0 6px 18px rgba(32, 42, 60, 0.10);
 }
 
 .hero-text h2 {
   font-size: 24px;
-  font-weight: 700;
+  font-weight: 600;
   margin-bottom: 8px;
 }
 
@@ -328,34 +313,32 @@ onMounted(async () => {
 
 .hero-tags span {
   padding: 5px 12px;
-  border-radius: 999px;
+  border-radius: 8px;
   font-size: 12px;
   background: rgba(255, 255, 255, 0.18);
-  backdrop-filter: blur(4px);
 }
 
 .hero-btn {
   border: none;
   padding: 10px 24px;
-  border-radius: 999px;
+  border-radius: 8px;
   font-size: 14px;
   font-weight: 600;
   font-family: inherit;
-  color: #1e4fd6;
+  color: var(--accent-deep);
   background: #fff;
   cursor: pointer;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
-  transition: transform 0.15s ease;
+  transition: opacity 0.15s ease;
 }
 
 .hero-btn:hover {
-  transform: translateY(-2px);
+  opacity: 0.9;
 }
 
 .hero-btn.disabled,
 .hero-btn:disabled {
   cursor: not-allowed;
-  color: rgba(30, 79, 214, 0.55);
+  color: rgba(31, 68, 121, 0.5);
   background: rgba(255, 255, 255, 0.72);
   box-shadow: none;
 }
@@ -366,24 +349,18 @@ onMounted(async () => {
 }
 
 .hero-art {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  text-align: center;
-}
-
-.hero-emoji {
-  font-size: 72px;
-  line-height: 1;
-  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.2));
+  flex: 0 0 auto;
 }
 
 .hero-meta {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 4px;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 16px 20px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .hero-store {
@@ -393,7 +370,7 @@ onMounted(async () => {
 
 .hero-status {
   padding: 2px 10px;
-  border-radius: 999px;
+  border-radius: 8px;
   font-size: 12px;
   background: rgba(63, 157, 99, 0.95);
 }
@@ -417,7 +394,7 @@ onMounted(async () => {
 
 .section-title span {
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--ink);
 }
 
@@ -439,12 +416,10 @@ onMounted(async () => {
   align-items: center;
   gap: 8px;
   padding: 16px 8px;
-  border: 1px solid rgba(255, 255, 255, 0.5);
+  border: 1px solid var(--line);
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.55);
-  backdrop-filter: blur(14px) saturate(150%);
-  -webkit-backdrop-filter: blur(14px) saturate(150%);
-  box-shadow: 0 6px 18px rgba(47, 107, 255, 0.06);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
   font-family: inherit;
   cursor: pointer;
   transition: all 0.15s ease;
@@ -453,13 +428,13 @@ onMounted(async () => {
 .cat-card:hover {
   border-color: var(--accent-light);
   background: rgba(255, 255, 255, 0.75);
-  box-shadow: 0 8px 22px rgba(47, 107, 255, 0.12);
+  box-shadow: var(--shadow);
 }
 
 .cat-card.active {
   border-color: var(--accent);
-  background: rgba(47, 107, 255, 0.88);
-  box-shadow: 0 8px 20px rgba(47, 107, 255, 0.28);
+  background: var(--accent);
+  box-shadow: var(--shadow);
 }
 
 .cat-icon {
@@ -503,11 +478,9 @@ onMounted(async () => {
 .product-card {
   overflow: hidden;
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.68);
-  backdrop-filter: blur(12px) saturate(140%);
-  -webkit-backdrop-filter: blur(12px) saturate(140%);
-  border: 1px solid rgba(255, 255, 255, 0.6);
-  box-shadow: 0 6px 18px rgba(47, 107, 255, 0.07);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
   cursor: pointer;
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
@@ -526,11 +499,11 @@ onMounted(async () => {
 }
 
 .cover.type-1 {
-  background: linear-gradient(135deg, #dbe7ff, #aac5ff);
+  background: #f0eee8;
 }
 
 .cover.type-2 {
-  background: linear-gradient(135deg, #dfe8ff, #c4d6ff);
+  background: #eef0eb;
 }
 
 .cover img {
@@ -565,7 +538,7 @@ onMounted(async () => {
   display: grid;
   place-items: center;
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 2px;
   color: #fff;
   background: rgba(26, 43, 74, 0.35);
@@ -575,7 +548,7 @@ onMounted(async () => {
   font-size: 12px;
   color: var(--muted);
   padding: 3px 10px;
-  border-radius: 999px;
+  border-radius: 8px;
   background: rgba(26, 43, 74, 0.06);
 }
 
@@ -637,7 +610,7 @@ onMounted(async () => {
 
 .p-price {
   font-size: 17px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--accent-deep);
 }
 
@@ -647,13 +620,13 @@ onMounted(async () => {
   align-items: center;
   gap: 2px;
   padding: 2px;
-  border-radius: 999px;
+  border-radius: 8px;
   transition: background 0.15s ease, border-color 0.15s ease;
 }
 
 .stepper.on {
-  background: rgba(47, 107, 255, 0.08);
-  border: 1px solid rgba(47, 107, 255, 0.16);
+  background: var(--accent-soft);
+  border: 1px solid var(--line);
 }
 
 .step-btn {
@@ -684,7 +657,7 @@ onMounted(async () => {
 .step-btn.minus {
   color: var(--accent-deep);
   background: #fff;
-  box-shadow: inset 0 0 0 1px rgba(47, 107, 255, 0.28);
+  border: 1px solid var(--line);
 }
 
 .step-btn.minus:hover {
@@ -696,7 +669,7 @@ onMounted(async () => {
   width: 28px;
   height: 28px;
   font-size: 18px;
-  box-shadow: 0 4px 10px rgba(47, 107, 255, 0.35);
+  box-shadow: var(--shadow-sm);
 }
 
 .step-btn.solo:hover {
@@ -707,7 +680,7 @@ onMounted(async () => {
   min-width: 20px;
   text-align: center;
   font-size: 13.5px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--accent-deep);
   font-variant-numeric: tabular-nums;
   animation: num-pop 0.18s ease;
@@ -738,19 +711,11 @@ onMounted(async () => {
   }
 
   .hero-art {
-    flex-direction: row;
     width: 100%;
-    justify-content: flex-start;
-    gap: 14px;
-    text-align: left;
-  }
-
-  .hero-emoji {
-    font-size: 52px;
   }
 
   .hero-meta {
-    align-items: flex-start;
+    width: 100%;
   }
 
   .cat-cards {

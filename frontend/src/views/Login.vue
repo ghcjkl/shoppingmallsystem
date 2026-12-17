@@ -133,20 +133,17 @@ const onSubmit = async () => {
   display: grid;
   place-items: center;
   padding: 24px;
-  background:
-    radial-gradient(60% 50% at 12% 8%, rgba(47, 107, 255, 0.18), transparent 60%),
-    radial-gradient(55% 48% at 100% 100%, rgba(120, 80, 40, 0.14), transparent 60%),
-    var(--app-bg);
+  background: var(--app-bg);
 }
 
 .login-card {
   width: 100%;
   max-width: 380px;
   padding: 34px 30px 26px;
-  border-radius: 24px;
+  border-radius: 12px;
   background: var(--surface);
-  border: 1px solid rgba(255, 255, 255, 0.9);
-  box-shadow: 0 24px 56px rgba(26, 43, 74, 0.14);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
 }
 
 .brand {
@@ -165,7 +162,7 @@ const onSubmit = async () => {
   place-items: center;
   font-size: 24px;
   background: var(--accent);
-  box-shadow: 0 8px 20px rgba(47, 107, 255, 0.32);
+  box-shadow: 0 8px 22px rgba(32, 42, 60, 0.14);
 }
 
 .brand-text strong {

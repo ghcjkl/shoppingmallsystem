@@ -194,10 +194,10 @@ onMounted(load)
   align-items: center;
   gap: 18px;
   padding: 20px 24px;
-  border-radius: 18px;
+  border-radius: 11px;
   color: #fff;
-  background: linear-gradient(120deg, rgba(47, 107, 255, 0.92) 0%, rgba(30, 79, 214, 0.95) 60%, rgba(91, 127, 255, 0.9) 100%);
-  box-shadow: 0 14px 32px rgba(47, 107, 255, 0.28);
+  background: var(--accent);
+  box-shadow: var(--shadow);
 }
 
 .pv-mark {
@@ -215,7 +215,7 @@ onMounted(load)
   align-items: center;
   gap: 10px;
   font-size: 19px;
-  font-weight: 700;
+  font-weight: 600;
   margin-bottom: 6px;
 }
 
@@ -236,7 +236,7 @@ onMounted(load)
 .pv-label {
   font-size: 12px;
   padding: 3px 10px;
-  border-radius: 999px;
+  border-radius: 8px;
   background: rgba(255, 255, 255, 0.2);
 }
 

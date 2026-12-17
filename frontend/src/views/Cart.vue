@@ -143,9 +143,9 @@ const clearCart = () => {
 }
 
 .section {
-  border-radius: 18px;
+  border-radius: 11px;
   background: var(--surface);
-  border: 1px solid rgba(30, 79, 214, 0.08);
+  border: 1px solid var(--line);
   box-shadow: var(--shadow-sm);
   overflow: hidden;
 }
@@ -153,7 +153,7 @@ const clearCart = () => {
 .section-title {
   padding: 14px 18px;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
   border-bottom: 1px solid var(--line);
   background: #f4f7ff;
 }
@@ -185,7 +185,6 @@ const clearCart = () => {
   background: rgba(255, 253, 249, 0.96);
   border: 1px solid rgba(255, 255, 255, 0.9);
   box-shadow: 0 16px 34px rgba(26, 43, 74, 0.16);
-  backdrop-filter: blur(18px);
 }
 
 .footer-right {
@@ -223,11 +222,11 @@ const clearCart = () => {
 }
 
 :deep(.thumb[data-type='1']) {
-  background: linear-gradient(135deg, #dbe7ff, #aac5ff);
+  background: #f0eee8;
 }
 
 :deep(.thumb[data-type='2']) {
-  background: linear-gradient(135deg, #dfe8ff, #c4d6ff);
+  background: #eef0eb;
 }
 
 :deep(.thumb-emoji) {
@@ -265,7 +264,7 @@ const clearCart = () => {
 
 :deep(.row-price) {
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--accent-deep);
 }
 

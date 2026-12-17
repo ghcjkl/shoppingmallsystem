@@ -342,9 +342,8 @@ onMounted(load)
 }
 
 .user-card {
-  background:
-    linear-gradient(120deg, rgba(47, 107, 255, 0.12), transparent 55%),
-    var(--surface);
+  background: var(--surface);
+  border: 1px solid var(--line);
 }
 
 .user-info {
@@ -360,7 +359,7 @@ onMounted(load)
   display: grid;
   place-items: center;
   font-size: 24px;
-  font-weight: 700;
+  font-weight: 600;
   color: #fff;
   background: var(--accent);
 }
@@ -387,8 +386,8 @@ onMounted(load)
 
 .level-badge {
   padding: 3px 12px;
-  border-radius: 999px;
-  font-weight: 700;
+  border-radius: 8px;
+  font-weight: 600;
   color: var(--accent-deep);
   background: #eef3ff;
 }
@@ -493,7 +492,7 @@ onMounted(load)
 
 .pt-points {
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--accent-deep);
 }
 
@@ -569,7 +568,7 @@ onMounted(load)
   gap: 14px;
   padding: 14px;
   border-radius: 14px;
-  background: linear-gradient(120deg, #eef3ff, #dce7ff);
+  background: var(--accent-soft);
 }
 
 .cp-left {
@@ -640,7 +639,7 @@ onMounted(load)
 
 .tx-amount {
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .tx-amount.pos {
@@ -715,7 +714,7 @@ onMounted(load)
 
 .rule-card.active {
   border-color: var(--accent);
-  background: rgba(47, 107, 255, 0.06);
+  background: var(--accent-soft);
 }
 
 .rule-main {
@@ -726,7 +725,7 @@ onMounted(load)
 
 .rule-amount {
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--ink);
 }
 
@@ -740,7 +739,7 @@ onMounted(load)
   font-weight: 600;
   color: #fff;
   background: var(--accent);
-  border-radius: 999px;
+  border-radius: 8px;
   padding: 2px 8px;
 }
 

@@ -413,7 +413,7 @@ async function removeRule(row) {
 .rule-preview-text { font-size: 13px; color: var(--ink-soft); }
 .rule-preview {
   margin-top: 4px; padding: 10px 12px; border-radius: 10px;
-  background: rgba(47, 107, 255, 0.06); font-size: 13px; color: var(--accent-deep);
+  background: var(--accent-soft); font-size: 13px; color: var(--accent-deep);
 }
 .tip { font-size: 12px; color: var(--muted); }
 .total { color: var(--accent-deep); }

@@ -311,11 +311,7 @@ onUnmounted(() => {
 .shell {
   min-height: 100vh;
   padding-left: 232px;
-  background:
-    radial-gradient(58% 46% at 100% 0%, rgba(47, 107, 255, 0.14), transparent 62%),
-    radial-gradient(50% 44% at 0% 100%, rgba(47, 107, 255, 0.08), transparent 60%),
-    var(--app-bg);
-  background-attachment: fixed;
+  background: var(--app-bg);
 }
 
 .sidebar {
@@ -329,9 +325,9 @@ onUnmounted(() => {
   flex-direction: column;
   padding: 22px 14px 16px;
   overflow: hidden;
-  border-radius: 24px;
-  background: linear-gradient(165deg, #1e3a8a 0%, #1a2f6d 55%, #14234f 100%);
-  box-shadow: 0 24px 48px rgba(20, 35, 79, 0.28);
+  border-radius: 14px;
+  background: #1b2a44;
+  box-shadow: 0 8px 24px rgba(32, 42, 60, 0.14);
 }
 
 .brand {
@@ -348,8 +344,9 @@ onUnmounted(() => {
   display: grid;
   place-items: center;
   font-size: 21px;
-  background: var(--accent);
-  box-shadow: 0 8px 20px rgba(47, 107, 255, 0.32);
+  background: #f5f8fd;
+  color: var(--accent);
+  box-shadow: none;
 }
 
 .brand-text strong {
@@ -408,7 +405,6 @@ onUnmounted(() => {
   background: var(--accent);
   color: #fff;
   font-weight: 600;
-  box-shadow: 0 10px 22px rgba(47, 107, 255, 0.28);
 }
 
 .nav-emoji {
@@ -424,9 +420,9 @@ onUnmounted(() => {
   display: grid;
   place-items: center;
   font-size: 11px;
-  font-weight: 700;
-  color: #1e4fd6;
-  background: #d6e4ff;
+  font-weight: 600;
+  color: var(--accent-deep);
+  background: var(--accent-soft);
 }
 
 /* 未读消息红点 */
@@ -472,14 +468,13 @@ onUnmounted(() => {
   min-width: 17px;
   height: 17px;
   padding: 0 4px;
-  border-radius: 9px;
-  background: #e5484d;
+  border-radius: 5px;
+  background: var(--red);
   color: #fff;
   font-size: 10.5px;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 17px;
   text-align: center;
-  box-shadow: 0 1px 4px rgba(229, 72, 77, 0.4);
 }
 
 .main {
@@ -496,11 +491,10 @@ onUnmounted(() => {
   align-items: center;
   justify-content: space-between;
   padding: 0 14px 0 24px;
-  border-radius: 18px;
-  background: rgba(255, 255, 255, 0.85);
-  border: 1px solid rgba(255, 255, 255, 0.85);
-  box-shadow: 0 14px 34px rgba(26, 43, 74, 0.08);
-  backdrop-filter: blur(16px);
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
 }
 
 .topbar-title h2 {
@@ -520,11 +514,11 @@ onUnmounted(() => {
 
 .level-tag {
   padding: 3px 10px;
-  border-radius: 999px;
+  border-radius: 6px;
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--accent-deep);
-  background: var(--accent-light-9, #eef3ff);
+  background: var(--accent-soft);
 }
 
 .user-name {
@@ -543,7 +537,7 @@ onUnmounted(() => {
 .pwd-btn {
   border: none;
   padding: 6px 14px;
-  border-radius: 999px;
+  border-radius: 7px;
   font-size: 12px;
   font-family: inherit;
   cursor: pointer;
@@ -571,9 +565,8 @@ onUnmounted(() => {
 
 .login-btn {
   color: #fff;
-  font-weight: 600;
+  font-weight: 500;
   background: var(--accent);
-  box-shadow: 0 6px 16px rgba(47, 107, 255, 0.26);
 }
 
 .login-btn:hover {
@@ -660,11 +653,10 @@ onUnmounted(() => {
     z-index: 40;
     display: flex;
     padding: 6px 4px;
-    border-radius: 20px;
-    background: rgba(255, 255, 255, 0.94);
-    border: 1px solid rgba(255, 255, 255, 0.9);
-    box-shadow: 0 16px 34px rgba(26, 43, 74, 0.16);
-    backdrop-filter: blur(18px);
+    border-radius: 10px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
   }
 
   .mnav-item {
@@ -705,7 +697,7 @@ onUnmounted(() => {
     display: grid;
     place-items: center;
     font-size: 10px;
-    font-weight: 700;
+    font-weight: 500;
     color: #fff;
     background: var(--red);
   }
@@ -716,10 +708,10 @@ onUnmounted(() => {
 /* el-popover 内容渲染到 body，需用非 scoped 样式 */
 .notice-popper.el-popover {
   padding: 0 !important;
-  border-radius: 14px !important;
+  border-radius: 10px !important;
   overflow: hidden;
-  border: 1px solid rgba(47, 107, 255, 0.12) !important;
-  box-shadow: 0 12px 32px rgba(24, 43, 84, 0.16) !important;
+  border: 1px solid var(--line) !important;
+  box-shadow: var(--shadow) !important;
 }
 
 .notice-popper .np-head {
@@ -738,7 +730,7 @@ onUnmounted(() => {
 .notice-popper .np-readall {
   border: none;
   background: transparent;
-  color: #2f6bff;
+  color: var(--accent);
   font-size: 12px;
   cursor: pointer;
   padding: 2px 4px;
@@ -802,7 +794,7 @@ onUnmounted(() => {
 }
 
 .notice-popper .np-item.unread .np-title {
-  color: #1e4fd6;
+  color: var(--accent-deep);
 }
 
 .notice-popper .np-content {
