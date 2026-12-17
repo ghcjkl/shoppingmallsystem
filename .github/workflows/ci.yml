@@ -33,8 +33,6 @@ jobs:
 
       - name: 建测试库
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq mysql-client
           # schema.sql 里写死了 USE shoping，先换成测试库名，免得污染主库
           sed -e 's/CREATE DATABASE IF NOT EXISTS shoping/CREATE DATABASE IF NOT EXISTS shoping_test/' \
               -e 's/^USE shoping;/USE shoping_test;/' \
